@@ -1,0 +1,44 @@
+---
+import '@fontsource/inter/400.css';
+import '@fontsource/inter/500.css';
+import '@fontsource/inter/600.css';
+import '../styles/arizona-flare.css';
+const canonicalURL = new URL('/', Astro.site);
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Folio AI has closed its doors</title>
+  <meta name="description" content="Folio AI has closed its doors. Thank you to everyone who tried it." />
+  <link rel="canonical" href={canonicalURL} />
+  <link rel="icon" href="/folio_favicon.png" type="image/png" />
+</head>
+<body class="font-body text-brand bg-white min-h-screen">
+  <main class="relative min-h-screen flex items-center justify-center px-6 py-16 overflow-hidden">
+    <div class="fixed inset-0 bg-cover bg-center opacity-[0.3]" style="background-image: url('/monet.webp')"></div>
+    <div class="relative max-w-xl w-full bg-white/90 backdrop-blur rounded-2xl shadow-sm border border-brand-border px-8 py-12 sm:px-12 text-center">
+      <a href="/" class="inline-flex items-center gap-3 mb-10">
+        <img src="/folio_logo_small.png" alt="" width="36" height="36" />
+        <span class="font-display text-2xl">Folio AI</span>
+      </a>
+      <h1 class="font-display text-3xl sm:text-4xl leading-tight mb-6">Folio AI has closed its doors</h1>
+      <p class="text-brand-muted text-base leading-relaxed mb-4">
+        After a lot of thought, we've decided to wind down Folio AI. All paid plans have been
+        cancelled, and all account data has been permanently deleted.
+      </p>
+      <p class="text-brand-muted text-base leading-relaxed mb-8">
+        Thank you to everyone who gave Folio a try. Every deck, every bug report and every piece of
+        feedback shaped what we built. We're truly grateful.
+      </p>
+      <p class="text-sm text-brand-light">
+        Questions? <a href="mailto:hello@get-folio.ai" class="underline">hello@get-folio.ai</a>
+      </p>
+      <p class="text-sm text-brand-light mt-6">
+        <a href="/privacy/" class="underline">Privacy</a> · <a href="/terms/" class="underline">Terms</a>
+      </p>
+    </div>
+  </main>
+</body>
+</html>
